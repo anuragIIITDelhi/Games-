@@ -1,0 +1,12 @@
+com\example\newsnakegame\Snake.class
+com\example\newsnakegame\SplashScreen.class
+com\example\newsnakegame\HelloApplication.class
+com\example\newsnakegame\Snake$Direction.class
+com\example\newsnakegame\HelloController.class
+com\example\newsnakegame\GameManager.class
+com\example\newsnakegame\Launcher.class
+com\example\newsnakegame\Snake$Point.class
+module-info.class
+com\example\newsnakegame\Food.class
+com\example\newsnakegame\HomeScreen.class
+com\example\newsnakegame\HelloApplication$1.class
